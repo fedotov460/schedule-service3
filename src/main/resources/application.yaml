@@ -1,0 +1,17 @@
+server:
+  port: 8093
+
+spring:
+  application:
+    name: schedule-service
+  cloud:
+    compatibility-verifier:
+      enabled: false
+
+app:
+  dataService:
+    baseUrl: "http://localhost:8091"
+  reportService:
+    baseUrl: "http://localhost:8092"
+  scheduler:
+    cron: "*/20 * * * * *"
